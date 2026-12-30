@@ -1,4 +1,4 @@
-# PhotoTally Index
+# Proofroll · Cross-computer index
 
 Compare a Google Photos Takeout folder with a backup on another computer using two small lists of SHA-256 fingerprints. Renaming a file makes no difference. If two files have the same name and size but different bytes, they count separately.
 
@@ -33,7 +33,7 @@ The tool uses the extension list in the script. It skips symlinks and unrelated 
 
 ## Prefer to scan ZIPs or see filenames?
 
-This is a companion to [PhotoTally](https://phototally.comet-mink-8698.chatgpt.site/?utm_source=github), our commercial desktop browser tool. Load old.ptindex into box 2 of the [free checker](https://phototally.comet-mink-8698.chatgpt.site/demo?utm_source=github) to compare unextracted ZIPs and export reports. Packaging your own media with an offline album viewer is an optional $9 purchase. Neither a purchase nor an account is needed for this script.
+This is a companion to [Proofroll Pro](https://proofroll.comet-mink-8698.chatgpt.site/?utm_source=github), our commercial desktop browser tool. Load old.ptindex into box 2 of the [free checker](https://proofroll.comet-mink-8698.chatgpt.site/demo?utm_source=github) to compare unextracted ZIPs and export reports. Packaging your own media with an offline album viewer is an optional $9 purchase. Neither a purchase nor an account is needed for this script.
 
 Run tests with `python -m unittest -v`. Report reproducible bugs with synthetic examples. Please don't post personal media, filenames or indexes.
 
